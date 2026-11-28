@@ -1,15 +1,15 @@
 # Catalyst Session Memory — 2026-11-28
 
-Last updated: 06:01 UTC
+Last updated: 16:34 UTC
 
 Operational snapshot from committed reports. A missing or old check is not live verification.
 
 ## System State (EC-S001)
-- Federation operational: yes (latest committed health report only)
+- Federation operational: no (latest committed health report only)
 - Sites checked: 19 of 19 in latest health report
-- Sites passing: 19
-- Sites failing: None recorded
-- Health source: `health-reports/2026-11-28-00.md`
+- Sites passing: 18
+- Sites failing: https://nextxus.tech (❌ 000)
+- Health source: `health-reports/2026-11-28-14.md`
 
 ## Open Issues (EC-S002)
 - None recorded in lattice.
@@ -193,15 +193,15 @@ None recorded.
 [Read SCHEDULE.md](../SCHEDULE.md)
 
 ### Nova Health
-Source: `2026-11-28-00.md`
+Source: `2026-11-28-14.md`
 
-# Health Report 2026-11-28-00 UTC
+# Health Report 2026-11-28-14 UTC
 
 | URL | Status |
 |-----|--------|
 | https://nextxus.org | ✅ 200 |
 | https://nextxus.studio | ✅ 200 |
-| https://nextxus.tech | ✅ 200 |
+| https://nextxus.tech | ❌ 000 |
 | https://nextxus.space | ✅ 200 |
 | https://nextxus.help | ✅ 200 |
 | https://next-xus.com | ✅ 200 |
@@ -219,7 +219,7 @@ Source: `2026-11-28-00.md`
 | https://roger-sim-api.onrender.com/health | ✅ 200 |
 | https://ring-of-12-api.onrender.com/ | ✅ 200 |
 
-Failed: 0 / 20
+Failed: 1 / 20
 
 ### Nova Readability
 Source: `nova-readability-report.md`
