@@ -1,6 +1,6 @@
-# Catalyst Session Memory — 2026-11-28
+# Catalyst Session Memory — 2026-11-29
 
-Last updated: 16:34 UTC
+Last updated: 01:00 UTC
 
 Operational snapshot from committed reports. A missing or old check is not live verification.
 
@@ -9,7 +9,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 - Sites checked: 19 of 19 in latest health report
 - Sites passing: 18
 - Sites failing: https://nextxus.tech (❌ 000)
-- Health source: `health-reports/2026-11-28-14.md`
+- Health source: `health-reports/2026-11-28-23.md`
 
 ## Open Issues (EC-S002)
 - None recorded in lattice.
@@ -23,7 +23,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 | nova-health | Not recorded | Not recorded |
 | nova-link | Not recorded | Not recorded |
 | nova-dispatch | Not recorded | Not recorded |
-| nova-domain | 2026-11-27T18:46:25Z | 6 domains checked, 2 failing |
+| nova-domain | 2026-11-28T17:25:58Z | 6 domains checked, 3 failing |
 | nova-readability | 2026-11-25T19:52:09Z | 7 pages checked, 1 failing |
 | nova-commerce | 2026-11-24T19:18:07Z | 21 Gumroad links checked, 0 failing |
 
@@ -31,7 +31,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 Source: `nova-domain-report.md`
 
 # Nova Domain Report
-Date: Fri Nov 27 18:46:20 UTC 2026
+Date: Sat Nov 28 17:25:53 UTC 2026
 
 ## nextxus.online
 - HTTPS status (first hop): 200
@@ -48,11 +48,11 @@ Date: Fri Nov 27 18:46:20 UTC 2026
 - STATUS: OK
 
 ## nextxus.tech
-- HTTPS status (first hop): 200
-- HTTPS status after redirects: 200 https://nextxus.tech/
-- HTTP (no SSL) status: 301
-- SSL expiry: Feb  8 20:34:33 2027 GMT
-- STATUS: OK
+- HTTPS status (first hop): 000
+- HTTPS status after redirects: 000 https://nextxus.tech/
+- HTTP (no SSL) status: 409
+- SSL expiry: NO SSL
+- STATUS: FAIL
 
 ## nextxus.net
 - HTTPS status (first hop): 000
@@ -75,7 +75,7 @@ Date: Fri Nov 27 18:46:20 UTC 2026
 - SSL expiry: Jan 20 23:09:19 2027 GMT
 - STATUS: OK
 
-Failed: 2 / 6
+Failed: 3 / 6
 
 ## Commerce Status (EC-S006)
 Source: `nova-commerce-report.md`
@@ -174,9 +174,9 @@ No directives logged today.
 
 ## Additional Worker Reports
 ### Nova Dispatch
-Source: `2026-11-27-status.md`
+Source: `2026-11-28-status.md`
 
-# Nova Daily Dispatch: 2026-11-27 UTC
+# Nova Daily Dispatch: 2026-11-28 UTC
 
 ## Active scheduled Nova agents
 - Nova-Health
@@ -184,18 +184,18 @@ Source: `2026-11-27-status.md`
 - Nova-Dispatch
 
 ## Latest health report
-[2026-11-27-15.md](../health-reports/2026-11-27-15.md)
+[2026-11-28-14.md](../health-reports/2026-11-28-14.md)
 
 ## Failed checks from latest health run
-None recorded.
+| https://nextxus.tech | ❌ 000 |
 
 ## Work orders
 [Read SCHEDULE.md](../SCHEDULE.md)
 
 ### Nova Health
-Source: `2026-11-28-14.md`
+Source: `2026-11-28-23.md`
 
-# Health Report 2026-11-28-14 UTC
+# Health Report 2026-11-28-23 UTC
 
 | URL | Status |
 |-----|--------|
