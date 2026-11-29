@@ -1,15 +1,15 @@
 # Catalyst Session Memory — 2026-11-29
 
-Last updated: 12:54 UTC
+Last updated: 22:26 UTC
 
 Operational snapshot from committed reports. A missing or old check is not live verification.
 
 ## System State (EC-S001)
 - Federation operational: no (latest committed health report only)
 - Sites checked: 19 of 19 in latest health report
-- Sites passing: 18
-- Sites failing: https://nextxus.tech (❌ 000)
-- Health source: `health-reports/2026-11-28-23.md`
+- Sites passing: 17
+- Sites failing: https://nextxus.org (❌ 000), https://nextxus.tech (❌ 000)
+- Health source: `health-reports/2026-11-29-14.md`
 
 ## Open Issues (EC-S002)
 - None recorded in lattice.
@@ -23,7 +23,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 | nova-health | Not recorded | Not recorded |
 | nova-link | Not recorded | Not recorded |
 | nova-dispatch | Not recorded | Not recorded |
-| nova-domain | 2026-11-28T17:25:58Z | 6 domains checked, 3 failing |
+| nova-domain | 2026-11-29T17:31:43Z | 6 domains checked, 5 failing |
 | nova-readability | 2026-11-25T19:52:09Z | 7 pages checked, 1 failing |
 | nova-commerce | 2026-11-24T19:18:07Z | 21 Gumroad links checked, 0 failing |
 
@@ -31,21 +31,21 @@ Operational snapshot from committed reports. A missing or old check is not live 
 Source: `nova-domain-report.md`
 
 # Nova Domain Report
-Date: Sat Nov 28 17:25:53 UTC 2026
+Date: Sun Nov 29 17:31:40 UTC 2026
 
 ## nextxus.online
-- HTTPS status (first hop): 200
-- HTTPS status after redirects: 200 https://nextxus.online/
-- HTTP (no SSL) status: 301
-- SSL expiry: Feb 10 11:18:14 2027 GMT
-- STATUS: OK
+- HTTPS status (first hop): 000
+- HTTPS status after redirects: 000 https://nextxus.online/
+- HTTP (no SSL) status: 409
+- SSL expiry: NO SSL
+- STATUS: FAIL
 
 ## nextxus.org
-- HTTPS status (first hop): 200
-- HTTPS status after redirects: 200 https://nextxus.org/
-- HTTP (no SSL) status: 301
-- SSL expiry: Feb 23 10:32:34 2027 GMT
-- STATUS: OK
+- HTTPS status (first hop): 000
+- HTTPS status after redirects: 000 https://nextxus.org/
+- HTTP (no SSL) status: 409
+- SSL expiry: NO SSL
+- STATUS: FAIL
 
 ## nextxus.tech
 - HTTPS status (first hop): 000
@@ -75,7 +75,7 @@ Date: Sat Nov 28 17:25:53 UTC 2026
 - SSL expiry: Jan 20 23:09:19 2027 GMT
 - STATUS: OK
 
-Failed: 3 / 6
+Failed: 5 / 6
 
 ## Commerce Status (EC-S006)
 Source: `nova-commerce-report.md`
@@ -174,9 +174,9 @@ No directives logged today.
 
 ## Additional Worker Reports
 ### Nova Dispatch
-Source: `2026-11-28-status.md`
+Source: `2026-11-29-status.md`
 
-# Nova Daily Dispatch: 2026-11-28 UTC
+# Nova Daily Dispatch: 2026-11-29 UTC
 
 ## Active scheduled Nova agents
 - Nova-Health
@@ -184,22 +184,23 @@ Source: `2026-11-28-status.md`
 - Nova-Dispatch
 
 ## Latest health report
-[2026-11-28-14.md](../health-reports/2026-11-28-14.md)
+[2026-11-29-14.md](../health-reports/2026-11-29-14.md)
 
 ## Failed checks from latest health run
+| https://nextxus.org | ❌ 000 |
 | https://nextxus.tech | ❌ 000 |
 
 ## Work orders
 [Read SCHEDULE.md](../SCHEDULE.md)
 
 ### Nova Health
-Source: `2026-11-28-23.md`
+Source: `2026-11-29-14.md`
 
-# Health Report 2026-11-28-23 UTC
+# Health Report 2026-11-29-14 UTC
 
 | URL | Status |
 |-----|--------|
-| https://nextxus.org | ✅ 200 |
+| https://nextxus.org | ❌ 000 |
 | https://nextxus.studio | ✅ 200 |
 | https://nextxus.tech | ❌ 000 |
 | https://nextxus.space | ✅ 200 |
@@ -219,7 +220,7 @@ Source: `2026-11-28-23.md`
 | https://roger-sim-api.onrender.com/health | ✅ 200 |
 | https://ring-of-12-api.onrender.com/ | ✅ 200 |
 
-Failed: 1 / 20
+Failed: 2 / 20
 
 ### Nova Readability
 Source: `nova-readability-report.md`
