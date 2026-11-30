@@ -1,6 +1,6 @@
 # Catalyst Session Memory — 2026-11-30
 
-Last updated: 05:53 UTC
+Last updated: 20:45 UTC
 
 Operational snapshot from committed reports. A missing or old check is not live verification.
 
@@ -9,7 +9,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 - Sites checked: 19 of 19 in latest health report
 - Sites passing: 17
 - Sites failing: https://nextxus.org (❌ 000), https://nextxus.tech (❌ 000)
-- Health source: `health-reports/2026-11-29-23.md`
+- Health source: `health-reports/2026-11-30-17.md`
 
 ## Open Issues (EC-S002)
 - None recorded in lattice.
@@ -23,7 +23,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 | nova-health | Not recorded | Not recorded |
 | nova-link | Not recorded | Not recorded |
 | nova-dispatch | Not recorded | Not recorded |
-| nova-domain | 2026-11-29T17:31:43Z | 6 domains checked, 5 failing |
+| nova-domain | 2026-11-30T09:16:18Z | 6 domains checked, 5 failing |
 | nova-readability | 2026-11-25T19:52:09Z | 7 pages checked, 1 failing |
 | nova-commerce | 2026-11-24T19:18:07Z | 21 Gumroad links checked, 0 failing |
 
@@ -31,7 +31,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 Source: `nova-domain-report.md`
 
 # Nova Domain Report
-Date: Sun Nov 29 17:31:40 UTC 2026
+Date: Mon Nov 30 09:16:15 UTC 2026
 
 ## nextxus.online
 - HTTPS status (first hop): 000
@@ -174,9 +174,9 @@ No directives logged today.
 
 ## Additional Worker Reports
 ### Nova Dispatch
-Source: `2026-11-29-status.md`
+Source: `2026-11-30-status.md`
 
-# Nova Daily Dispatch: 2026-11-29 UTC
+# Nova Daily Dispatch: 2026-11-30 UTC
 
 ## Active scheduled Nova agents
 - Nova-Health
@@ -184,7 +184,7 @@ Source: `2026-11-29-status.md`
 - Nova-Dispatch
 
 ## Latest health report
-[2026-11-29-14.md](../health-reports/2026-11-29-14.md)
+[2026-11-29-23.md](../health-reports/2026-11-29-23.md)
 
 ## Failed checks from latest health run
 | https://nextxus.org | ❌ 000 |
@@ -194,9 +194,9 @@ Source: `2026-11-29-status.md`
 [Read SCHEDULE.md](../SCHEDULE.md)
 
 ### Nova Health
-Source: `2026-11-29-23.md`
+Source: `2026-11-30-17.md`
 
-# Health Report 2026-11-29-23 UTC
+# Health Report 2026-11-30-17 UTC
 
 | URL | Status |
 |-----|--------|
