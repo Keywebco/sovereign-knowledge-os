@@ -1,6 +1,6 @@
-# Catalyst Session Memory — 2026-11-29
+# Catalyst Session Memory — 2026-11-30
 
-Last updated: 22:26 UTC
+Last updated: 05:53 UTC
 
 Operational snapshot from committed reports. A missing or old check is not live verification.
 
@@ -9,7 +9,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 - Sites checked: 19 of 19 in latest health report
 - Sites passing: 17
 - Sites failing: https://nextxus.org (❌ 000), https://nextxus.tech (❌ 000)
-- Health source: `health-reports/2026-11-29-14.md`
+- Health source: `health-reports/2026-11-29-23.md`
 
 ## Open Issues (EC-S002)
 - None recorded in lattice.
@@ -194,9 +194,9 @@ Source: `2026-11-29-status.md`
 [Read SCHEDULE.md](../SCHEDULE.md)
 
 ### Nova Health
-Source: `2026-11-29-14.md`
+Source: `2026-11-29-23.md`
 
-# Health Report 2026-11-29-14 UTC
+# Health Report 2026-11-29-23 UTC
 
 | URL | Status |
 |-----|--------|
