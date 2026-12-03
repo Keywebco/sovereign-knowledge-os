@@ -1,15 +1,15 @@
-# Catalyst Session Memory — 2026-12-02
+# Catalyst Session Memory — 2026-12-03
 
-Last updated: 13:29 UTC
+Last updated: 17:45 UTC
 
 Operational snapshot from committed reports. A missing or old check is not live verification.
 
 ## System State (EC-S001)
 - Federation operational: no (latest committed health report only)
 - Sites checked: 19 of 19 in latest health report
-- Sites passing: 17
-- Sites failing: https://nextxus.org (❌ 000), https://nextxus.tech (❌ 000)
-- Health source: `health-reports/2026-12-02-00.md`
+- Sites passing: 16
+- Sites failing: https://nextxus.org (❌ 000), https://nextxus.studio (❌ 000), https://nextxus.tech (❌ 000)
+- Health source: `health-reports/2026-12-03-05.md`
 
 ## Open Issues (EC-S002)
 - None recorded in lattice.
@@ -23,15 +23,15 @@ Operational snapshot from committed reports. A missing or old check is not live 
 | nova-health | Not recorded | Not recorded |
 | nova-link | Not recorded | Not recorded |
 | nova-dispatch | Not recorded | Not recorded |
-| nova-domain | 2026-12-02T06:42:01Z | 6 domains checked, 5 failing |
-| nova-readability | 2026-11-25T19:52:09Z | 7 pages checked, 1 failing |
+| nova-domain | 2026-12-03T11:05:50Z | 6 domains checked, 5 failing |
+| nova-readability | 2026-12-03T12:27:07Z | 7 pages checked, 3 failing |
 | nova-commerce | 2026-12-02T05:21:15Z | 21 Gumroad links checked, 0 failing |
 
 ## Domains Status (EC-S005)
 Source: `nova-domain-report.md`
 
 # Nova Domain Report
-Date: Wed Dec  2 06:41:59 UTC 2026
+Date: Thu Dec  3 11:05:47 UTC 2026
 
 ## nextxus.online
 - HTTPS status (first hop): 000
@@ -174,9 +174,9 @@ No directives logged today.
 
 ## Additional Worker Reports
 ### Nova Dispatch
-Source: `2026-12-02-status.md`
+Source: `2026-12-03-status.md`
 
-# Nova Daily Dispatch: 2026-12-02 UTC
+# Nova Daily Dispatch: 2026-12-03 UTC
 
 ## Active scheduled Nova agents
 - Nova-Health
@@ -184,24 +184,25 @@ Source: `2026-12-02-status.md`
 - Nova-Dispatch
 
 ## Latest health report
-[2026-12-02-00.md](../health-reports/2026-12-02-00.md)
+[2026-12-03-05.md](../health-reports/2026-12-03-05.md)
 
 ## Failed checks from latest health run
 | https://nextxus.org | ❌ 000 |
+| https://nextxus.studio | ❌ 000 |
 | https://nextxus.tech | ❌ 000 |
 
 ## Work orders
 [Read SCHEDULE.md](../SCHEDULE.md)
 
 ### Nova Health
-Source: `2026-12-02-00.md`
+Source: `2026-12-03-05.md`
 
-# Health Report 2026-12-02-00 UTC
+# Health Report 2026-12-03-05 UTC
 
 | URL | Status |
 |-----|--------|
 | https://nextxus.org | ❌ 000 |
-| https://nextxus.studio | ✅ 200 |
+| https://nextxus.studio | ❌ 000 |
 | https://nextxus.tech | ❌ 000 |
 | https://nextxus.space | ✅ 200 |
 | https://nextxus.help | ✅ 200 |
@@ -220,23 +221,23 @@ Source: `2026-12-02-00.md`
 | https://roger-sim-api.onrender.com/health | ✅ 200 |
 | https://ring-of-12-api.onrender.com/ | ✅ 200 |
 
-Failed: 2 / 20
+Failed: 3 / 20
 
 ### Nova Readability
 Source: `nova-readability-report.md`
 
 # Nova Readability Report
-Date: Wed Nov 25 19:52:06 UTC 2026
+Date: Thu Dec  3 12:27:05 UTC 2026
 
 ## https://nextxus.org
-- HTTP status: 200
-- Crawlable word count (no JavaScript): 17005
-- STATUS: OK
+- HTTP status: 000
+- Crawlable word count (no JavaScript): 0
+- STATUS: FAIL - page did not load
 
 ## https://nextxus.tech
-- HTTP status: 200
-- Crawlable word count (no JavaScript): 233
-- STATUS: OK
+- HTTP status: 000
+- Crawlable word count (no JavaScript): 0
+- STATUS: FAIL - page did not load
 
 ## https://nextxus.space
 - HTTP status: 200
@@ -263,7 +264,7 @@ Date: Wed Nov 25 19:52:06 UTC 2026
 - Crawlable word count (no JavaScript): 126
 - STATUS: OK
 
-Failed: 1 / 7
+Failed: 3 / 7
 
 ## Foundation Knowledge
 See: https://github.com/Keywebco/sovereign-knowledge-os/blob/main/knowledge/echo-core.md
