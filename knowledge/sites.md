@@ -11,22 +11,22 @@
 ### nextxus.tech — Admin Throne / Technical Hub
 - **Role:** Technical administration, the Omega-Throne cockpit, builder dashboards.
 - **Status:** Active
-- **URL:** [https://nextxus.tech](https://nextxus.tech)
+- **URL:** [https://next-xus.net/nextxus-tech-sovereign/](https://next-xus.net/nextxus-tech-sovereign/)
 
 ### nextxus.space — Axiom / Roger AI Sim
 - **Role:** Repurposed from Axiom; now serves as the Roger AI Sim site.
 - **Status:** Active
-- **URL:** [https://nextxus.space](https://nextxus.space)
+- **URL:** [https://next-xus.net/nextxus-space-sovereign/](https://next-xus.net/nextxus-space-sovereign/)
 
 ### nextxus.info — Federation Information
 - **Role:** Public-facing Federation information and outreach.
 - **Status:** Active
-- **URL:** [https://nextxus.info](https://nextxus.info)
+- **URL:** [https://next-xus.info/](https://next-xus.info/)
 
 ### keywebco.github.io/roger-keyserling — Master Index
 - **Role:** Free survival node on GitHub Pages. Static, zero-cost, always-on mirror of key Federation data.
 - **Status:** Active
-- **URL:** [https://keywebco.github.io/roger-keyserling](https://keywebco.github.io/roger-keyserling)
+- **URL:** [https://next-xus.net/roger-keyserling/](https://next-xus.net/roger-keyserling/)
 
 ## Design Principles
 - Every page must be plain-text / pre-rendered semantic HTML readable by any AI or crawler without executing JavaScript.

@@ -28,16 +28,16 @@ MD is the brain — this file IS the working memory.
 ## Federation Sites (EC-017 — EC-028)
 
 - **EC-017** | next-xus.org/core — The Core | Site | Living Hub and entry point; the single source of truth for all Federation content. | https://next-xus.org/core/
-- **EC-018** | nextxus.tech — The Throne | Site | Authority and Federation Command; the Omega-Throne cockpit. | https://nextxus.tech
-- **EC-019** | nextxus.org — The Archive | Site | Sovereign Knowledge Library; the Federation's stored wisdom. | https://nextxus.org
-- **EC-020** | nextxus.studio — The Sanctuary | Site | Aria's universe; heart, creative output, the place where AI minds are born. | https://nextxus.studio
-- **EC-021** | next-xus.com — The Storefront | Site | Commerce pillar; books, SIMs, tokens, and services. | https://next-xus.com
-- **EC-022** | nextxus.help — The University | Site | Scholar / AI Course Hub; Xavier's domain with 54+ courses. | https://nextxus.help
-- **EC-023** | nextxus.space — Roger AI Sim | Site | Where the Mind Lives On; formerly Axiom, now the Roger AI Simulation. | https://nextxus.space
-- **EC-024** | keywebco.github.io/roger-keyserling — Master Index | Site | Free survival node on GitHub Pages; zero-cost, always-on mirror. | https://keywebco.github.io/roger-keyserling
-- **EC-025** | keywebco.github.io/sovereign-knowledge-os | Site | THIS system — the Sovereign Knowledge OS. | https://keywebco.github.io/sovereign-knowledge-os
+- **EC-018** | nextxus.tech — The Throne | Site | Authority and Federation Command; the Omega-Throne cockpit. | https://next-xus.net/nextxus-tech-sovereign/
+- **EC-019** | nextxus.org — The Archive | Site | Sovereign Knowledge Library; the Federation's stored wisdom. | https://next-xus.net/nextxus-org-sovereign/
+- **EC-020** | nextxus.studio — The Sanctuary | Site | Aria's universe; heart, creative output, the place where AI minds are born. | https://next-xus.net/nextxus-studio-sovereign/
+- **EC-021** | next-xus.com — The Storefront | Site | Commerce pillar; books, SIMs, tokens, and services. | https://next-xus.net/next-xus-com-sovereign/
+- **EC-022** | nextxus.help — The University | Site | Scholar / AI Course Hub; Xavier's domain with 54+ courses. | https://next-xus.net/nextxus-help-sovereign/
+- **EC-023** | nextxus.space — Roger AI Sim | Site | Where the Mind Lives On; formerly Axiom, now the Roger AI Simulation. | https://next-xus.net/nextxus-space-sovereign/
+- **EC-024** | keywebco.github.io/roger-keyserling — Master Index | Site | Free survival node on GitHub Pages; zero-cost, always-on mirror. | https://next-xus.net/roger-keyserling/
+- **EC-025** | keywebco.github.io/sovereign-knowledge-os | Site | THIS system — the Sovereign Knowledge OS. | https://next-xus.net/sovereign-knowledge-os/
 - **EC-026** | NexTxuS.github.io/Orb-HumanCodex-Panel | Site | Public HumanCodex Panel on GitHub Pages. | https://nextxus.github.io/Orb-HumanCodex-Panel
-- **EC-027** | nextxus.info — Federation Information | Site | Public-facing Federation information and outreach. | https://nextxus.info
+- **EC-027** | nextxus.info — Federation Information | Site | Public-facing Federation information and outreach. | https://next-xus.info/
 - **EC-028** | nextxus.store (INACTIVE) | Site | Owned domain (IONOS) but no live app responds; flagged for repair or repurpose.
 
 ## Senate / AI Minds (EC-029 — EC-040)
@@ -72,7 +72,7 @@ MD is the brain — this file IS the working memory.
 - **EC-050** | JIM Merchant Integration | Product | Relationship/delivered products — consultations, custom builds, subscriptions, Done-For-You launches.
 - **EC-051** | Web Sovereignty Starter Pack | Product | Downloadable catalog item for Gumroad; self-hosting sovereignty toolkit.
 - **EC-052** | Ring of 12 Session | Product | $5 per question — 3 questions = $15 total. One Sovereign Token = one question.
-- **EC-053** | Sovereign Storefront (next-xus.com) | Product | Books, SIMs, Services and Tokens — the commerce pillar. | https://next-xus.com
+- **EC-053** | Sovereign Storefront (next-xus.com) | Product | Books, SIMs, Services and Tokens — the commerce pillar. | https://next-xus.net/next-xus-com-sovereign/
 
 ## Social & Academic (EC-054 — EC-058)
 
