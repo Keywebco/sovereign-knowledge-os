@@ -39,7 +39,7 @@ labels for (at least) four different things. This document is ONLY item 3:
    `knowledge/echo-core.md` in this repo. The file IS the working memory.
    Presented on its own page at `knowledge/echo-core.html`.
 2. **EC-64 Protocol / Echo 64** — ONE encoding system, not 64 systems:
-   `Keywebco/echo-64`, live at https://keywebco.github.io/echo-64/ — a
+   `Keywebco/echo-64`, live at https://next-xus.net/echo-64/ — a
    self-contained, token-efficient encoding standard for AI memory,
    cross-system communication, and condensed context transfer. It is the
    capsule encoding standard (see §6).
