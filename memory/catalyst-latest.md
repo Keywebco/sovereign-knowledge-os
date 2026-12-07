@@ -1,15 +1,15 @@
-# Catalyst Session Memory — 2026-12-06
+# Catalyst Session Memory — 2026-12-07
 
-Last updated: 22:36 UTC
+Last updated: 05:54 UTC
 
 Operational snapshot from committed reports. A missing or old check is not live verification.
 
 ## System State (EC-S001)
-- Federation operational: no (latest committed health report only)
+- Federation operational: yes (latest committed health report only)
 - Sites checked: 19 of 19 in latest health report
-- Sites passing: 16
-- Sites failing: https://nextxus.org (❌ 000), https://nextxus.studio (❌ 000), https://nextxus.tech (❌ 000)
-- Health source: `health-reports/2026-12-06-14.md`
+- Sites passing: 19
+- Sites failing: None recorded
+- Health source: `health-reports/2026-12-06-23.md`
 
 ## Open Issues (EC-S002)
 - None recorded in lattice.
@@ -195,33 +195,33 @@ Source: `2026-12-06-status.md`
 [Read SCHEDULE.md](../SCHEDULE.md)
 
 ### Nova Health
-Source: `2026-12-06-14.md`
+Source: `2026-12-06-23.md`
 
-# Health Report 2026-12-06-14 UTC
+# Health Report 2026-12-06-23 UTC
 
 | URL | Status |
 |-----|--------|
-| https://nextxus.org | ❌ 000 |
-| https://nextxus.studio | ❌ 000 |
-| https://nextxus.tech | ❌ 000 |
-| https://nextxus.space | ✅ 200 |
-| https://nextxus.help | ✅ 200 |
-| https://next-xus.com | ✅ 200 |
-| https://keywebco.github.io | ✅ 200 |
-| https://keywebco.github.io/nextxus-sim/ | ✅ 200 |
-| https://keywebco.github.io/nextxus-sim/roger-sim.html | ✅ 200 |
-| https://keywebco.github.io/ring-of-12/ | ✅ 200 |
-| https://keywebco.github.io/ring-of-three/ | ✅ 200 |
-| https://keywebco.github.io/plexus-relay/ | ✅ 200 |
-| https://keywebco.github.io/nextxus-blog/ | ✅ 200 |
-| https://keywebco.github.io/nextxus-tools/ | ✅ 200 |
-| https://keywebco.github.io/sovereigntools/ | ✅ 200 |
-| https://keywebco.github.io/roger-keyserling/ | ✅ 200 |
-| https://keywebco.github.io/nextxus-ai-minds-lab/ | ✅ 200 |
+| https://next-xus.net/nextxus-org-sovereign/ | ✅ 200 |
+| https://next-xus.net/nextxus-studio-sovereign/ | ✅ 200 |
+| https://next-xus.net/nextxus-tech-sovereign/ | ✅ 200 |
+| https://next-xus.net/nextxus-space-sovereign/ | ✅ 200 |
+| https://next-xus.net/nextxus-help-sovereign/ | ✅ 200 |
+| https://next-xus.net/next-xus-com-sovereign/ | ✅ 200 |
+| https://next-xus.net/ | ✅ 200 |
+| https://next-xus.net/nextxus-sim/ | ✅ 200 |
+| https://next-xus.net/nextxus-sim/roger-sim.html | ✅ 200 |
+| https://next-xus.net/ring-of-12/ | ✅ 200 |
+| https://next-xus.net/ring-of-three/ | ✅ 200 |
+| https://next-xus.net/plexus-relay/ | ✅ 200 |
+| https://next-xus.net/nextxus-blog/ | ✅ 200 |
+| https://next-xus.net/nextxus-tools/ | ✅ 200 |
+| https://next-xus.net/sovereigntools/ | ✅ 200 |
+| https://next-xus.net/roger-keyserling/ | ✅ 200 |
+| https://next-xus.net/nextxus-ai-minds-lab/ | ✅ 200 |
 | https://roger-sim-api.onrender.com/health | ✅ 200 |
 | https://ring-of-12-api.onrender.com/ | ✅ 200 |
 
-Failed: 3 / 20
+Failed: 0 / 20
 
 ### Nova Readability
 Source: `nova-readability-report.md`
