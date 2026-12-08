@@ -1,6 +1,6 @@
 # Catalyst Session Memory — 2026-12-08
 
-Last updated: 09:36 UTC
+Last updated: 22:59 UTC
 
 Operational snapshot from committed reports. A missing or old check is not live verification.
 
@@ -9,7 +9,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 - Sites checked: 19 of 19 in latest health report
 - Sites passing: 19
 - Sites failing: None recorded
-- Health source: `health-reports/2026-12-08-05.md`
+- Health source: `health-reports/2026-12-08-17.md`
 
 ## Open Issues (EC-S002)
 - None recorded in lattice.
@@ -23,15 +23,15 @@ Operational snapshot from committed reports. A missing or old check is not live 
 | nova-health | Not recorded | Not recorded |
 | nova-link | Not recorded | Not recorded |
 | nova-dispatch | Not recorded | Not recorded |
-| nova-domain | 2026-12-07T22:38:55Z | 6 domains checked, 5 failing |
+| nova-domain | 2026-12-08T21:14:37Z | 6 domains checked, 5 failing |
 | nova-readability | 2026-12-03T12:27:07Z | 7 pages checked, 3 failing |
-| nova-commerce | 2026-12-02T05:21:15Z | 21 Gumroad links checked, 0 failing |
+| nova-commerce | 2026-12-08T19:59:16Z | 21 Gumroad links checked, 0 failing |
 
 ## Domains Status (EC-S005)
 Source: `nova-domain-report.md`
 
 # Nova Domain Report
-Date: Mon Dec  7 22:38:52 UTC 2026
+Date: Tue Dec  8 21:14:34 UTC 2026
 
 ## nextxus.online
 - HTTPS status (first hop): 000
@@ -81,7 +81,7 @@ Failed: 5 / 6
 Source: `nova-commerce-report.md`
 
 # Nova Commerce Report
-Date: Wed Dec  2 05:21:10 UTC 2026
+Date: Tue Dec  8 19:59:08 UTC 2026
 
 ## https://keywebster.gumroad.com/l/ahfwii
 - HTTP status: 200
@@ -174,9 +174,9 @@ No directives logged today.
 
 ## Additional Worker Reports
 ### Nova Dispatch
-Source: `2026-12-07-status.md`
+Source: `2026-12-08-status.md`
 
-# Nova Daily Dispatch: 2026-12-07 UTC
+# Nova Daily Dispatch: 2026-12-08 UTC
 
 ## Active scheduled Nova agents
 - Nova-Health
@@ -184,7 +184,7 @@ Source: `2026-12-07-status.md`
 - Nova-Dispatch
 
 ## Latest health report
-[2026-12-07-17.md](../health-reports/2026-12-07-17.md)
+[2026-12-08-17.md](../health-reports/2026-12-08-17.md)
 
 ## Failed checks from latest health run
 None recorded.
@@ -193,9 +193,9 @@ None recorded.
 [Read SCHEDULE.md](../SCHEDULE.md)
 
 ### Nova Health
-Source: `2026-12-08-05.md`
+Source: `2026-12-08-17.md`
 
-# Health Report 2026-12-08-05 UTC
+# Health Report 2026-12-08-17 UTC
 
 | URL | Status |
 |-----|--------|
