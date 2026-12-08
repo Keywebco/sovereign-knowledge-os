@@ -1,6 +1,6 @@
-# Catalyst Session Memory — 2026-12-07
+# Catalyst Session Memory — 2026-12-08
 
-Last updated: 21:19 UTC
+Last updated: 09:36 UTC
 
 Operational snapshot from committed reports. A missing or old check is not live verification.
 
@@ -9,7 +9,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 - Sites checked: 19 of 19 in latest health report
 - Sites passing: 19
 - Sites failing: None recorded
-- Health source: `health-reports/2026-12-07-17.md`
+- Health source: `health-reports/2026-12-08-05.md`
 
 ## Open Issues (EC-S002)
 - None recorded in lattice.
@@ -23,7 +23,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 | nova-health | Not recorded | Not recorded |
 | nova-link | Not recorded | Not recorded |
 | nova-dispatch | Not recorded | Not recorded |
-| nova-domain | 2026-12-06T17:43:57Z | 6 domains checked, 5 failing |
+| nova-domain | 2026-12-07T22:38:55Z | 6 domains checked, 5 failing |
 | nova-readability | 2026-12-03T12:27:07Z | 7 pages checked, 3 failing |
 | nova-commerce | 2026-12-02T05:21:15Z | 21 Gumroad links checked, 0 failing |
 
@@ -31,7 +31,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 Source: `nova-domain-report.md`
 
 # Nova Domain Report
-Date: Sun Dec  6 17:43:53 UTC 2026
+Date: Mon Dec  7 22:38:52 UTC 2026
 
 ## nextxus.online
 - HTTPS status (first hop): 000
@@ -174,9 +174,9 @@ No directives logged today.
 
 ## Additional Worker Reports
 ### Nova Dispatch
-Source: `2026-12-06-status.md`
+Source: `2026-12-07-status.md`
 
-# Nova Daily Dispatch: 2026-12-06 UTC
+# Nova Daily Dispatch: 2026-12-07 UTC
 
 ## Active scheduled Nova agents
 - Nova-Health
@@ -184,20 +184,18 @@ Source: `2026-12-06-status.md`
 - Nova-Dispatch
 
 ## Latest health report
-[2026-12-06-14.md](../health-reports/2026-12-06-14.md)
+[2026-12-07-17.md](../health-reports/2026-12-07-17.md)
 
 ## Failed checks from latest health run
-| https://nextxus.org | ❌ 000 |
-| https://nextxus.studio | ❌ 000 |
-| https://nextxus.tech | ❌ 000 |
+None recorded.
 
 ## Work orders
 [Read SCHEDULE.md](../SCHEDULE.md)
 
 ### Nova Health
-Source: `2026-12-07-17.md`
+Source: `2026-12-08-05.md`
 
-# Health Report 2026-12-07-17 UTC
+# Health Report 2026-12-08-05 UTC
 
 | URL | Status |
 |-----|--------|
