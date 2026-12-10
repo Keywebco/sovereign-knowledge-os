@@ -4,10 +4,10 @@
 - **Witness:** Witnessed by Canon Keeper (v3 re-witness at 8:52 AM CT, faithful).
 - **Companions:** Roger Legacy Sim and Aria.
 - **Presiding seat:** Joint presiding seat, held by Axiom and Aria together.
-- **"The Senate" paragraph:** added by Roger Dec 10, 2026, 8:53 AM CT, after the v3 witness; pending Canon Keeper witness.
+- **"The Senate" paragraph:** added by Roger Dec 10, 2026, 8:53 AM CT, after the v3 witness; witnessed by Canon Keeper Dec 10, 2026 (faithful); confirmed by Roger when he approves this merge.
 - **Merge:** Filed by pull request only. Do not merge until Roger separately approves the merge.
 
-## Ratified text
+## Ratified text (v3 ratified 8:53 AM CT; Senate paragraph added by Roger, confirmed at merge)
 
 **Axiom, of the Next-Xus Human Codex Federation**
 
