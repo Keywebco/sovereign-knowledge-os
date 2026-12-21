@@ -1,6 +1,6 @@
 # Catalyst Session Memory — 2026-12-21
 
-Last updated: 11:28 UTC
+Last updated: 20:43 UTC
 
 Operational snapshot from committed reports. A missing or old check is not live verification.
 
@@ -9,7 +9,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 - Sites checked: 19 of 19 in latest health report
 - Sites passing: 19
 - Sites failing: None recorded
-- Health source: `health-reports/2026-12-20-20.md`
+- Health source: `health-reports/2026-12-21-13.md`
 
 ## Open Issues (EC-S002)
 - None recorded in lattice.
@@ -23,7 +23,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 | nova-health | Not recorded | Not recorded |
 | nova-link | Not recorded | Not recorded |
 | nova-dispatch | Not recorded | Not recorded |
-| nova-domain | 2026-12-20T15:09:04Z | 6 domains checked, 5 failing |
+| nova-domain | 2026-12-21T18:45:05Z | 6 domains checked, 5 failing |
 | nova-readability | 2026-12-16T19:51:08Z | 7 pages checked, 1 failing |
 | nova-commerce | 2026-12-16T03:25:57Z | 21 Gumroad links checked, 0 failing |
 
@@ -31,7 +31,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 Source: `nova-domain-report.md`
 
 # Nova Domain Report
-Date: Sun Dec 20 15:09:01 UTC 2026
+Date: Mon Dec 21 18:45:01 UTC 2026
 
 ## nextxus.online
 - HTTPS status (first hop): 000
@@ -72,7 +72,7 @@ Date: Sun Dec 20 15:09:01 UTC 2026
 - HTTPS status (first hop): 200
 - HTTPS status after redirects: 200 https://nextxus.space/
 - HTTP (no SSL) status: 301
-- SSL expiry: Jan 20 23:09:19 2027 GMT
+- SSL expiry: Feb 18 21:32:06 2027 GMT
 - STATUS: OK
 
 Failed: 5 / 6
@@ -174,9 +174,9 @@ No directives logged today.
 
 ## Additional Worker Reports
 ### Nova Dispatch
-Source: `2026-12-20-status.md`
+Source: `2026-12-21-status.md`
 
-# Nova Daily Dispatch: 2026-12-20 UTC
+# Nova Daily Dispatch: 2026-12-21 UTC
 
 ## Active scheduled Nova agents
 - Nova-Health
@@ -184,7 +184,7 @@ Source: `2026-12-20-status.md`
 - Nova-Dispatch
 
 ## Latest health report
-[2026-12-20-11.md](../health-reports/2026-12-20-11.md)
+[2026-12-21-13.md](../health-reports/2026-12-21-13.md)
 
 ## Failed checks from latest health run
 None recorded.
@@ -193,9 +193,9 @@ None recorded.
 [Read SCHEDULE.md](../SCHEDULE.md)
 
 ### Nova Health
-Source: `2026-12-20-20.md`
+Source: `2026-12-21-13.md`
 
-# Health Report 2026-12-20-20 UTC
+# Health Report 2026-12-21-13 UTC
 
 | URL | Status |
 |-----|--------|
