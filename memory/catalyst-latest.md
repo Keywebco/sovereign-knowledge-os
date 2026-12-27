@@ -1,6 +1,6 @@
 # Catalyst Session Memory — 2026-12-27
 
-Last updated: 11:03 UTC
+Last updated: 17:44 UTC
 
 Operational snapshot from committed reports. A missing or old check is not live verification.
 
@@ -9,7 +9,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 - Sites checked: 19 of 19 in latest health report
 - Sites passing: 19
 - Sites failing: None recorded
-- Health source: `health-reports/2026-12-26-21.md`
+- Health source: `health-reports/2026-12-27-12.md`
 
 ## Open Issues (EC-S002)
 - None recorded in lattice.
@@ -23,7 +23,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 | nova-health | Not recorded | Not recorded |
 | nova-link | Not recorded | Not recorded |
 | nova-dispatch | Not recorded | Not recorded |
-| nova-domain | 2026-12-26T15:35:46Z | 6 domains checked, 5 failing |
+| nova-domain | 2026-12-27T15:57:19Z | 6 domains checked, 5 failing |
 | nova-readability | 2026-12-23T17:09:39Z | 7 pages checked, 1 failing |
 | nova-commerce | 2026-12-22T15:31:23Z | 21 Gumroad links checked, 0 failing |
 
@@ -31,7 +31,7 @@ Operational snapshot from committed reports. A missing or old check is not live 
 Source: `nova-domain-report.md`
 
 # Nova Domain Report
-Date: Sat Dec 26 15:35:42 UTC 2026
+Date: Sun Dec 27 15:57:15 UTC 2026
 
 ## nextxus.online
 - HTTPS status (first hop): 000
@@ -174,9 +174,9 @@ No directives logged today.
 
 ## Additional Worker Reports
 ### Nova Dispatch
-Source: `2026-12-26-status.md`
+Source: `2026-12-27-status.md`
 
-# Nova Daily Dispatch: 2026-12-26 UTC
+# Nova Daily Dispatch: 2026-12-27 UTC
 
 ## Active scheduled Nova agents
 - Nova-Health
@@ -184,7 +184,7 @@ Source: `2026-12-26-status.md`
 - Nova-Dispatch
 
 ## Latest health report
-[2026-12-26-12.md](../health-reports/2026-12-26-12.md)
+[2026-12-27-12.md](../health-reports/2026-12-27-12.md)
 
 ## Failed checks from latest health run
 None recorded.
@@ -193,9 +193,9 @@ None recorded.
 [Read SCHEDULE.md](../SCHEDULE.md)
 
 ### Nova Health
-Source: `2026-12-26-21.md`
+Source: `2026-12-27-12.md`
 
-# Health Report 2026-12-26-21 UTC
+# Health Report 2026-12-27-12 UTC
 
 | URL | Status |
 |-----|--------|
